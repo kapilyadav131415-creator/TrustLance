@@ -18,7 +18,7 @@ const metadata = {
 
 createAppKit({
   adapters: [new EthersAdapter()],
-  networks,
+  networks: networks as any,
   metadata, 
   projectId,
   features: { analytics: true }

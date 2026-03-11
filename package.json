@@ -9,6 +9,13 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@reown/appkit": "^1.8.19",
+    "@reown/appkit-adapter-ethers": "^1.8.19",
+    "@web3modal/ethers": "^5.1.11",
+    "@web3modal/react": "^2.7.1",
+    "axios": "^1.13.6",
+    "ethers": "^6.16.0",
+    "ipfs-http-client": "^60.0.1",
     "next": "16.1.6",
     "react": "19.2.3",
     "react-dom": "19.2.3"

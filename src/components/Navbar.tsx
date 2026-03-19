@@ -22,6 +22,7 @@ export default function Navbar() {
         <Link href="/gigs" className="text-xs font-bold uppercase tracking-widest opacity-60 hover:opacity-100 transition">Marketplace</Link>
         <Link href="/gigs/leaderboard" className="text-xs font-bold uppercase tracking-widest opacity-60 hover:opacity-100 transition">Leaderboard</Link>
         <Link href="/about" className="text-xs font-bold uppercase tracking-widest opacity-60 hover:opacity-100 transition">About</Link>
+        <Link href="/blockchain" className="text-xs font-bold uppercase tracking-widest opacity-60 hover:opacity-100 transition">BlockChain</Link>
       </div>
 
       {/* Wallet Connect Button */}
